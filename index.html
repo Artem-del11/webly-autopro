@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoPro — Премиум автосервис в Екатеринбурге</title>
+    <meta name="description" content="AutoPro — профессиональный автосервис: ремонт, детейлинг, тюнинг. Гарантия качества, опытные мастера, современное оборудование.">
+    <meta name="keywords" content="автосервис, ремонт авто, детейлинг, тюнинг, Екатеринбург">
+    
+    <!-- Шрифты Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Иконки Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚗</text></svg>">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================
+         ШАПКА
+    ============================= -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <span class="logo__icon">🚗</span>
+                <span class="logo__text">Auto<span class="accent">Pro</span></span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <a href="#services" class="nav__link">Услуги</a>
+                <a href="#process" class="nav__link">Как работаем</a>
+                <a href="#cases" class="nav__link">Кейсы</a>
+                <a href="#reviews" class="nav__link">Отзывы</a>
+                <a href="#faq" class="nav__link">FAQ</a>
+                <a href="#contacts" class="nav__link">Контакты</a>
+            </nav>
+            
+            <a href="tel:+73431234567" class="header__phone">
+                <i class="fas fa-phone"></i>
+                <span>+7 (343) 123-45-67</span>
+            </a>
+            
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================
+         HERO
+    ============================= -->
+    <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__container">
+            <span class="hero__badge">🏆 №1 автосервис в Екатеринбурге</span>
+            <h1 class="hero__title">Премиум сервис<br>для твоего <span class="accent">авто</span></h1>
+            <p class="hero__subtitle">Ремонт, детейлинг и тюнинг любой сложности. Гарантия 2 года на все работы. Современное оборудование и опытные мастера.</p>
+            <div class="hero__buttons">
+                <a href="#contacts" class="btn btn--primary">Записаться на сервис</a>
+                <a href="#services" class="btn btn--outline">Наши услуги</a>
+            </div>
+        </div>
+        
+        <!-- Счётчики -->
+        <div class="hero__stats">
+            <div class="container hero__stats-container">
+                <div class="counter">
+                    <span class="counter__number" data-target="500">0</span>
+                    <span class="counter__plus">+</span>
+                    <p class="counter__label">авто отремонтировано</p>
+                </div>
+                <div class="counter">
+                    <span class="counter__number" data-target="10">0</span>
+                    <p class="counter__label">лет на рынке</p>
+                </div>
+                <div class="counter">
+                    <span class="counter__number" data-target="24">0</span>
+                    <span class="counter__plus">/7</span>
+                    <p class="counter__label">поддержка клиентов</p>
+                </div>
+                <div class="counter">
+                    <span class="counter__number" data-target="98">0</span>
+                    <span class="counter__plus">%</span>
+                    <p class="counter__label">довольных клиентов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         УСЛУГИ
+    ============================= -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Наши услуги</span>
+                <h2 class="section__title">Что мы делаем<br>с твоим <span class="accent">авто</span></h2>
+            </div>
+            
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-wrench"></i></div>
+                    <h3 class="service-card__title">Ремонт двигателя</h3>
+                    <p class="service-card__desc">Капитальный ремонт, диагностика, замена комплектующих любой сложности</p>
+                    <span class="service-card__price">от 5 000 ₽</span>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-car-side"></i></div>
+                    <h3 class="service-card__title">Детейлинг</h3>
+                    <p class="service-card__desc">Профессиональная мойка, полировка, керамическое покрытие кузова</p>
+                    <span class="service-card__price">от 3 500 ₽</span>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-cog"></i></div>
+                    <h3 class="service-card__title">Тюнинг</h3>
+                    <p class="service-card__desc">Чип-тюнинг, установка спортивных деталей, прошивка ЭБУ</p>
+                    <span class="service-card__price">от 8 000 ₽</span>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-paint-roller"></i></div>
+                    <h3 class="service-card__title">Покраска</h3>
+                    <p class="service-card__desc">Кузовной ремонт, покраска в камере, локальные работы</p>
+                    <span class="service-card__price">от 15 000 ₽</span>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-bolt"></i></div>
+                    <h3 class="service-card__title">Электрика</h3>
+                    <p class="service-card__desc">Диагностика проводки, ремонт ЭБУ, установка сигнализации</p>
+                    <span class="service-card__price">от 2 000 ₽</span>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon"><i class="fas fa-tire"></i></div>
+                    <h3 class="service-card__title">Шиномонтаж</h3>
+                    <p class="service-card__desc">Балансировка, сезонная замена, хранение шин</p>
+                    <span class="service-card__price">от 1 500 ₽</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         КАК РАБОТАЕМ
+    ============================= -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Процесс работы</span>
+                <h2 class="section__title">Всего <span class="accent">4 шага</span><br>до идеального авто</h2>
+            </div>
+            
+            <div class="process__grid">
+                <div class="process-step">
+                    <div class="process-step__number">01</div>
+                    <h3 class="process-step__title">Заявка</h3>
+                    <p class="process-step__desc">Оставь заявку на сайте или позвони — обсудим детали</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-step__number">02</div>
+                    <h3 class="process-step__title">Диагностика</h3>
+                    <p class="process-step__desc">Бесплатно осмотрим авто и составим точную смету</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-step__number">03</div>
+                    <h3 class="process-step__title">Ремонт</h3>
+                    <p class="process-step__desc">Выполняем работы качественно и в срок, ты на связи</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-step__number">04</div>
+                    <h3 class="process-step__title">Готово</h3>
+                    <p class="process-step__desc">Забираешь идеальное авто с гарантией 2 года</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         КЕЙСЫ ДО/ПОСЛЕ
+    ============================= -->
+    <section class="cases" id="cases">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Наши работы</span>
+                <h2 class="section__title">Кейсы <span class="accent">До/После</span></h2>
+            </div>
+            
+            <div class="cases__grid">
+                <!-- КЕЙС 1: Детейлинг (грязный → чистый) -->
+                <div class="case">
+                    <div class="case__images">
+                        <div class="case__image case__image--before">
+                            <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=600" alt="Грязный автомобиль до мойки">
+                            <span class="case__label">До</span>
+                        </div>
+                        <div class="case__image case__image--after">
+                            <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600" alt="Чистый автомобиль после детейлинга">
+                            <span class="case__label case__label--after">После</span>
+                        </div>
+                    </div>
+                    <h3 class="case__title">Детейлинг BMW X5</h3>
+                    <p class="case__desc">Полная химчистка салона + полировка кузова</p>
+                </div>
+                
+                <!-- КЕЙС 2: Кузовной ремонт (битый → восстановленный) -->
+                <div class="case">
+                    <div class="case__images">
+                        <div class="case__image case__image--before">
+                            <img src="https://images.unsplash.com/photo-1605152276897-4f618f831968?w=600" alt="Битый автомобиль до ремонта">
+                            <span class="case__label">До</span>
+                        </div>
+                        <div class="case__image case__image--after">
+                            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600" alt="Mercedes после покраски">
+                            <span class="case__label case__label--after">После</span>
+                        </div>
+                    </div>
+                    <h3 class="case__title">Покраска Mercedes</h3>
+                    <p class="case__desc">Восстановление крыла после ДТП</p>
+                </div>
+                
+                <!-- КЕЙС 3: Тюнинг (стоковый → тюнингованный) -->
+                <div class="case">
+                    <div class="case__images">
+                        <div class="case__image case__image--before">
+                            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600" alt="Porsche до тюнинга">
+                            <span class="case__label">До</span>
+                        </div>
+                        <div class="case__image case__image--after">
+                            <img src="https://images.unsplash.com/photo-1614200179396-2bdb77ebf81b?w=600" alt="Porsche после тюнинга">
+                            <span class="case__label case__label--after">После</span>
+                        </div>
+                    </div>
+                    <h3 class="case__title">Тюнинг Porsche 911</h3>
+                    <p class="case__desc">Чип-тюнинг + спортивный обвес</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         ОТЗЫВЫ
+    ============================= -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Отзывы клиентов</span>
+                <h2 class="section__title">Что о нас говорят<br><span class="accent">клиенты</span></h2>
+            </div>
+            
+            <div class="reviews__grid">
+                <div class="review">
+                    <div class="review__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review__text">"Сделали капремонт двигателя на моём Volvo. Работали быстро, всё чётко по смете. Через 2 года езжу — никаких проблем. Рекомендую!"</p>
+                    <div class="review__author">
+                        <div class="review__avatar">АИ</div>
+                        <div>
+                            <h4>Алексей Иванов</h4>
+                            <span>Volvo XC60</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review">
+                    <div class="review__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review__text">"Детейлинг — топ! Машина выглядит как новая после полировки и керамики. Цены адекватные, мастера знают своё дело. Спасибо!"</p>
+                    <div class="review__author">
+                        <div class="review__avatar">МС</div>
+                        <div>
+                            <h4>Мария Соколова</h4>
+                            <span>BMW X3</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review">
+                    <div class="review__stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review__text">"Делал чип-тюнинг — прибавили 40 л.с. без потери ресурса. Парни настоящие профи! Уже третий раз обращаюсь, всегда всё на высоте."</p>
+                    <div class="review__author">
+                        <div class="review__avatar">ДК</div>
+                        <div>
+                            <h4>Дмитрий Козлов</h4>
+                            <span>Audi A4</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         FAQ
+    ============================= -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">Вопросы и ответы</span>
+                <h2 class="section__title">Часто <span class="accent">спрашивают</span></h2>
+            </div>
+            
+            <div class="faq__list">
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Сколько времени занимает диагностика?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Базовая диагностика занимает 30-60 минут и проводится бесплатно. Углублённая диагностика с разборкой — от 2 до 4 часов.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Какая гарантия на работы?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Мы даём гарантию 2 года на все виды работ. На запчасти — гарантия производителя (от 6 месяцев до 3 лет).</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Можно ли пригнать авто на эвакуаторе?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Да, у нас есть свой эвакуатор. Для клиентов с заказом от 10 000 ₽ — доставка авто в сервис бесплатно по городу.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Работаете ли с страховыми компаниями?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Да, мы официальные партнёры всех крупных страховых компаний. Поможем оформить документы и провести ремонт по страховке.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-item__question">
+                        <span>Какой график работы?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Сервис работает ежедневно с 9:00 до 21:00. Аварийный выезд и эвакуатор — круглосуточно.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+         КОНТАКТЫ + ФОРМА
+    ============================= -->
+    <section class="contacts" id="contacts">
+        <div class="container contacts__container">
+            <div class="contacts__info">
+                <span class="section__label">Контакты</span>
+                <h2 class="section__title">Запишись на<br><span class="accent">сервис</span></h2>
+                <p class="contacts__text">Оставь заявку — перезвоним в течение 10 минут и подберём удобное время</p>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Адрес</h4>
+                        <p>г. Екатеринбург, ул. Промышленная, 25</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Телефон</h4>
+                        <p><a href="tel:+73431234567">+7 (343) 123-45-67</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Часы работы</h4>
+                        <p>Ежедневно с 9:00 до 21:00</p>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contacts__form">
+                <h3 class="form__title">Записаться на сервис</h3>
+                <input type="text" placeholder="Ваше имя" class="form__input" required>
+                <input type="tel" placeholder="Телефон" class="form__input" required>
+                <input type="text" placeholder="Марка и модель авто" class="form__input" required>
+                <select class="form__input" required>
+                    <option value="">Выберите услугу</option>
+                    <option>Ремонт двигателя</option>
+                    <option>Детейлинг</option>
+                    <option>Тюнинг</option>
+                    <option>Покраска</option>
+                    <option>Электрика</option>
+                    <option>Шиномонтаж</option>
+                    <option>Диагностика</option>
+                </select>
+                <textarea placeholder="Опишите проблему (необязательно)" class="form__input form__textarea"></textarea>
+                <button type="submit" class="btn btn--primary btn--full">Записаться на сервис</button>
+                <p class="form__note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============================
+         ФУТЕР
+    ============================= -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__top">
+                <a href="#" class="logo">
+                    <span class="logo__icon">🚗</span>
+                    <span class="logo__text">Auto<span class="accent">Pro</span></span>
+                </a>
+                <div class="footer__socials">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__text">© 2025 AutoPro. Все права защищены.</p>
+                <p class="footer__dev">Сайт разработан <a href="#">Webly</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка наверх -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
